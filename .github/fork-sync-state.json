@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-14T02:08:23.741306+00:00",
+  "checked_at": "2026-12-15T07:53:54.100966+00:00",
   "upstream": "openphish/public_feed",
   "upstream_branch": "main",
-  "upstream_commit": "daf44b0d283f73bfdc69418e03e1352533bdee86",
+  "upstream_commit": "c8ac688330519ea64baf834a815a4c561b181bc0",
   "version": 1,
   "workflow_policy": "preserve fork workflows; never import upstream workflows"
 }
